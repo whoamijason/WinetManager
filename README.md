@@ -27,7 +27,7 @@ sudo systemctl enable --now NetworkManager
 ## Modo de uso
 en tu terminal de preferencia, ejecuta los siguientes comandos:
 ```bash
-git clone https://github.com/whoamijas0n/WinetManager.git
+git clone https://github.com/whoamijason/WinetManager.git
 cd WinetManager
 bash wifi_connect.sh
 ```
